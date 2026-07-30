@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "be-amsa-reporter-te": {
+      "type": "stdio",
+      "command": "C:/Users/maunahan/AppData/Local/Microsoft/WindowsApps/python3.11.exe",
+      "args": ["-m", "be_amsa_reporter_te.server"],
+      "cwd": "C:/Users/maunahan/.copilot/MCPservers/be-amsa-reporter-te",
+      "env": {
+        "BEAR_BASE_ROOT": "\\\\Mucsdn31\\ATV_Power_Pro\\MOSFET_TE\\Test_program_status_tracking\\Copilot_BE_AMSA",
+        "BEAR_AMSA_LNK": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\AMSA 5.1\\AMSA 5.1.lnk"
+      }
+    }
+  }
+}

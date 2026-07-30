@@ -1,0 +1,23 @@
+[project]
+name = "be-amsa-reporter-te"
+version = "1.0.0"
+description = "MCP server that drives AMSA 5.1 to run a BE analysis on a validated effdata folder, mark Scatter+Probability plots for high-GrR tests, set setup information, write the HTML report, and build a PowerPoint summary. Refactored, optimized, watchdog-guarded successor to be-amsa-manager-te."
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.2.0",
+    "pywinauto>=0.6.9",
+    "pywin32>=306",
+    "beautifulsoup4>=4.12",
+    "python-pptx>=0.6.21",
+    "matplotlib>=3.7",
+]
+
+[project.scripts]
+be-amsa-reporter-te = "be_amsa_reporter_te.server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["be_amsa_reporter_te"]
